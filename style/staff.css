@@ -1,0 +1,29 @@
+.staff-post{
+    /* background-color: red; */
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    font-family: "Ubuntu", sans-serif;
+}
+.staff-cards{
+    background-color: aliceblue;
+    border: 2px solid ;
+    width: 400px;
+    text-align: center;
+    /* padding: 10px; */
+    border-radius: 10px;
+}
+.staff-image img{
+    width: 100%;
+    border-radius: 12px;
+}
+.staff-name{
+    font-weight: 800;
+}
+.staff-desc{
+    font-weight: 300;
+    padding: 10px;
+}
